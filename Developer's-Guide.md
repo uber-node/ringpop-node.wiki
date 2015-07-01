@@ -1,4 +1,3 @@
-# Developer's Guide
 As a developer, you'll want to know how to plug ringpop into your application. The sections below may make this easier for you:
 
 ## Table of Contents
