@@ -22,6 +22,7 @@ All other properties should be considered private. Any mutation of properties no
 * `whoami()` - Returns the address of the running node
 
 **Events**
+
 These events are emitted from the top-level Ringpop object when:
 
 * `ready` - ringpop has been bootstrapped
