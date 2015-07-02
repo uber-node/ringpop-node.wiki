@@ -22,9 +22,12 @@ All other properties should be considered private. Any mutation of properties no
 * `whoami()` - Returns the address of the running node
 
 **Events**
+These events are emitted from the top-level Ringpop object when:
+
 * `ready` - ringpop has been bootstrapped
 * `changed` - ring or membership state is changed (DEPRECATED)
 * `lookup` - A key has been looked up. A single argument is provided to the listener which takes the shape: `{ timing: Number }`
+* `membershipChecksumComputed` - the membership's checksum has been recomputed after a membership update
 * `membershipChanged` - membership state has changed (status or incarnation number). A membership change may result in a ring change.
 * `requestProxy.checksumsDiffer` - a proxied request arrives at its destination and source/destination checksums differ
 * `requestProxy.requestProxied` - a request is sent over the proxy channel
