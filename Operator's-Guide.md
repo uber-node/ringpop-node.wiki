@@ -4,12 +4,13 @@ As an operator, you'll want to know how to configure and monitor ringpop in prod
 ringpop emits stats using the `statsd` client provided to its constructor. All stats listed below are relative to a `ringpop.<hostPort>` prefix.
 
 **Counts**
+* `filtered-change` - a change that was recorded for dissemination was filtered at the time it was to be issued
 * `full-sync` - the full membership state is disseminated during gossip
+* `join.complete` - a join is completed
 * `join.recv` - a join request is received
-* `membership-update.alive` - a member becomes alive
-* `membership-update.faulty` - a member becomes faulty
-* `membership-update.new` - a new member is added
-* `membership-update.suspect` - a member becomes suspect
+* `membership.checksum-computed` - membership checksum was recomputed upon receiving and applying a membership update
+* `membership-set.(alive|suspect|faulty)` - a membership update with the specified status is applied after bootstrap
+* `membership-update.(alive|suspect|faulty)` - a membership update with the specified status is applied
 * `ping.recv` - a ping is received
 * `ping.send` - a ping is sent
 * `ping-req.recv` - a ping-req is received
@@ -20,6 +21,9 @@ ringpop emits stats using the `statsd` client provided to its constructor. All s
 * `requestProxy.retry.reroute.local` - a proxied request is rerouted to a local handler
 * `requestProxy.retry.reroute.remote` - a proxied request is rerouted to a remote node
 * `requestProxy.retry.succeeded` - a proxied request is retried and succeeds
+* `requestProxy.send.error` - a proxied request fails to be sent
+* `requestProxy.send.success` - a proxied request is sent
+* `ring.checksum-computed` - the ring's checksum was recomputed after a server was added/removed
 
 **Gauges**
 * `changes.apply` - number of changes applied when disseminated during gossip
