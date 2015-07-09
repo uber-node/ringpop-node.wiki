@@ -39,6 +39,6 @@ ringpop emits stats using the `statsd` client provided to its constructor. All s
 * `ping-req` - response times of a ping-req
 * `ping-req.other-members` - the number of random members select for a ping-req (NOTE: This will be changed to a gauge)
 * `ping-req-ping` - response times of a ping sent in response to a ping-req received
-* `protocol-delay` - the expected delay of the protocol period
-* `protocol-frequency` - the actual delay of the protocol period taking into account gossip response times
+* `protocol.delay` - the expected delay of the protocol period
+* `protocol.frequency` - the actual delay of the protocol period taking into account gossip response times
 * `updates` - the number of updates processed during the last membership update (NOTE: This will be changed to a gauge)
