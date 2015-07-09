@@ -1,4 +1,4 @@
-tick-cluster is a utility located in the `scripts/` directory that allows you quickly spin up a Ringpop cluster of arbitrary size and test basic failure modes.
+tick-cluster is a utility located in the `scripts/` directory that allows you to quickly spin up a Ringpop cluster of arbitrary size and test basic failure modes.
 
 To use tick-cluster, simply run:
 
