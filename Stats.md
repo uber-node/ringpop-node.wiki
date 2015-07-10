@@ -1,10 +1,5 @@
 ringpop emits stats using the `statsd` client provided to its constructor. All stats listed below are relative to a `ringpop.<hostPort>` prefix.
 
-Type  | Name | Description
-------------- | ------------- | -------------
-count  | filtered-change | A change that was recorded for dissemination was filtered at the time it was to be issued
-count  | full-sync | The full membership state is disseminated during gossip
-count  | join.complete | A join is completed
 **Counts**
 * `filtered-change` - a change that was recorded for dissemination was filtered at the time it was to be issued
 * `full-sync` - the full membership state is disseminated during gossip
@@ -32,7 +27,7 @@ count  | join.complete | A join is completed
 * `changes.disseminate` - number of changes to disseminate during gossip
 * `checksum` - the membership checksum (recomputed after membership change)
 * `max-piggyback` - max number of times a change is disseminated during gossip
-* member-count-by-round - The number of members pinged per protocol period round
+* `member-count-by-round` - The number of members pinged per protocol period round
 * `num-members` - number of members in membership (emitted when membership is updated)
 
 **Timers**
@@ -44,6 +39,6 @@ count  | join.complete | A join is completed
 * `ping-req-ping` - response times of a ping sent in response to a ping-req received
 * `protocol.delay` - the expected delay of the protocol period
 * `protocol.frequency` - the actual delay of the protocol period taking into account gossip response times
-* round-time - The time it takes to complete a protocol period round
-* shuffle-time - The time it takes for membership to be shuffled after a protocol period round is completed
+* `round-time` - The time it takes to complete a protocol period round
+* `shuffle-time` - The time it takes for membership to be shuffled after a protocol period round is completed
 * `updates` - the number of updates processed during the last membership update (NOTE: This will be changed to a gauge)
