@@ -3,7 +3,8 @@ ringpop emits stats using the `statsd` client provided to its constructor. All s
 Type  | Name | Description
 ------------- | ------------- | -------------
 count  | filtered-change | A change that was recorded for dissemination was filtered at the time it was to be issued
-count  | Content Cell
+count  | full-sync | The full membership state is disseminated during gossip
+count  | join.complete | A join is completed
 **Counts**
 * `filtered-change` - a change that was recorded for dissemination was filtered at the time it was to be issued
 * `full-sync` - the full membership state is disseminated during gossip
